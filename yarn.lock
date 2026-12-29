@@ -1366,19 +1366,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/pluginutils@npm:^5.4.0":
-  version: 5.4.0
-  resolution: "@rollup/pluginutils@npm:5.4.0"
+"@rollup/pluginutils@npm:^5.5.1":
+  version: 5.6.1
+  resolution: "@rollup/pluginutils@npm:5.6.1"
   dependencies:
     "@types/estree": "npm:^1.0.0"
     estree-walker: "npm:^2.0.2"
-    picomatch: "npm:^4.0.2"
+    picomatch: "npm:^4.0.4"
   peerDependencies:
-    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
   peerDependenciesMeta:
     rollup:
       optional: true
-  checksum: 10c0/ccc2cbd3a05df642df60ab05ffb81b2e564bd945e2a118bb8a474ea75b941033c8f44273133d4865643cca1492d0c80b14de1281f74779a64285a80fc3a194d8
+  checksum: 10c0/5318bfe265d0dfb403437e7734fde74f9a4ca70703f0dabfe1088e57de3ae38d5971f75afd318e48dcc1cdd012c80c69fdc94cf9ab937d4aa3c7df070b9e4198
   languageName: node
   linkType: hard
 
@@ -1786,7 +1786,7 @@ __metadata:
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     vite: "npm:^8.3.7"
-    vite-plugin-eslint2: "npm:^5.3.0"
+    vite-plugin-eslint2: "npm:^5.3.2"
     vitest: "npm:^5.0.4"
     web-vitals: "npm:^6.2.3"
   languageName: unknown
@@ -3070,7 +3070,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"picomatch@npm:^4.0.2, picomatch@npm:^4.0.4":
+"picomatch@npm:^4.0.4":
   version: 4.0.5
   resolution: "picomatch@npm:4.0.5"
   checksum: 10c0/947bc6b6e1ff1e6c5aaf95b107a0839d12802f4f7b867663f67d47accba939ca1cb582cf99dfc30438efa1c4648ac5990967e783e8929c36b03e8440704ef1bd
@@ -3602,11 +3602,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plugin-eslint2@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "vite-plugin-eslint2@npm:5.3.0"
+"vite-plugin-eslint2@npm:^5.3.2":
+  version: 5.3.2
+  resolution: "vite-plugin-eslint2@npm:5.3.2"
   dependencies:
-    "@rollup/pluginutils": "npm:^5.4.0"
+    "@rollup/pluginutils": "npm:^5.5.1"
     debug: "npm:^4.4.3"
   peerDependencies:
     "@types/eslint": ^7.0.0 || ^8.0.0 || ^9.0.0
@@ -3621,7 +3621,7 @@ __metadata:
       optional: true
     rollup:
       optional: true
-  checksum: 10c0/5c30243952e7f6650bfecfe16cc14001c12ddbfdf25eb75f90a0bafe2e260652da38b8f52ca4ec45d37a664cf9d1f3f2aa06a39dcd92bac4db2b2faf9365fff5
+  checksum: 10c0/5f2d5568a2bc383f46dff184f9b536055aeeca4716cbe93ca8b4376aaebf1572e0ae5a5c210ebb6642d7971def912aa70940d4bde0f6e0c3d077ca6b0947fa83
   languageName: node
   linkType: hard
 
