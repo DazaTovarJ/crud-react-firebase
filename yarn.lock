@@ -1553,22 +1553,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/pluginutils@npm:^5.5.1":
-  version: 5.6.1
-  resolution: "@rollup/pluginutils@npm:5.6.1"
-  dependencies:
-    "@types/estree": "npm:^1.0.0"
-    estree-walker: "npm:^2.0.2"
-    picomatch: "npm:^4.0.4"
-  peerDependencies:
-    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
-  peerDependenciesMeta:
-    rollup:
-      optional: true
-  checksum: 10c0/5318bfe265d0dfb403437e7734fde74f9a4ca70703f0dabfe1088e57de3ae38d5971f75afd318e48dcc1cdd012c80c69fdc94cf9ab937d4aa3c7df070b9e4198
-  languageName: node
-  linkType: hard
-
 "@testing-library/jest-dom@npm:^8.0.0":
   version: 8.0.0
   resolution: "@testing-library/jest-dom@npm:8.0.0"
@@ -1980,7 +1964,7 @@ __metadata:
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     vite: "npm:^8.4.6"
-    vite-plugin-eslint2: "npm:^5.3.2"
+    vite-plugin-eslint2: "npm:^6.0.1"
     vitest: "npm:^5.1.2"
     web-vitals: "npm:^6.2.3"
   languageName: unknown
@@ -2003,7 +1987,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"debug@npm:^4.1.0, debug@npm:^4.3.1, debug@npm:^4.3.2, debug@npm:^4.3.5, debug@npm:^4.4.3":
+"debug@npm:^4.1.0, debug@npm:^4.3.1, debug@npm:^4.3.2, debug@npm:^4.3.5":
   version: 4.4.3
   resolution: "debug@npm:4.4.3"
   dependencies:
@@ -2261,13 +2245,6 @@ __metadata:
   version: 5.3.0
   resolution: "estraverse@npm:5.3.0"
   checksum: 10c0/1ff9447b96263dec95d6d67431c5e0771eb9776427421260a3e2f0fdd5d6bd4f8e37a7338f5ad2880c9f143450c9b1e4fc2069060724570a49cf9cf0312bd107
-  languageName: node
-  linkType: hard
-
-"estree-walker@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "estree-walker@npm:2.0.2"
-  checksum: 10c0/53a6c54e2019b8c914dc395890153ffdc2322781acf4bd7d1a32d7aedc1710807bdcd866ac133903d5629ec601fbb50abe8c2e5553c7f5a0afdd9b6af6c945af
   languageName: node
   linkType: hard
 
@@ -3816,26 +3793,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plugin-eslint2@npm:^5.3.2":
-  version: 5.3.2
-  resolution: "vite-plugin-eslint2@npm:5.3.2"
+"vite-plugin-eslint2@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "vite-plugin-eslint2@npm:6.0.1"
   dependencies:
-    "@rollup/pluginutils": "npm:^5.5.1"
-    debug: "npm:^4.4.3"
+    obug: "npm:^3.0.0"
+    picomatch: "npm:^4.0.7"
   peerDependencies:
-    "@types/eslint": ^7.0.0 || ^8.0.0 || ^9.0.0
-    eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
-    rolldown: ^1.0.0-0 || ^1.0.0
-    rollup: ^2.0.0 || ^3.0.0 || ^4.0.0
-    vite: ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-  peerDependenciesMeta:
-    "@types/eslint":
-      optional: true
-    rolldown:
-      optional: true
-    rollup:
-      optional: true
-  checksum: 10c0/5f2d5568a2bc383f46dff184f9b536055aeeca4716cbe93ca8b4376aaebf1572e0ae5a5c210ebb6642d7971def912aa70940d4bde0f6e0c3d077ca6b0947fa83
+    eslint: ^10.0.0
+    vite: ^8.0.0
+  checksum: 10c0/852346a26cef766a68adb00e49bf5964e3012138fa8c252a1db2f9720ee803a2813e84b0c0c1befd60298a496013386f5d4d64d504d3a869188e8b1365c3bbb0
   languageName: node
   linkType: hard
 
